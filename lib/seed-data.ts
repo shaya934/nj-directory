@@ -1,0 +1,63 @@
+// Starting categories, counties and towns. All of these can be edited later in the admin area.
+
+export const CATEGORIES: [name: string, icon: string][] = [
+  ['Restaurants & Food', 'utensils'],
+  ['Contractors & Home Improvement', 'hammer'],
+  ['Plumbing & HVAC', 'wrench'],
+  ['Electricians', 'zap'],
+  ['Roofing', 'home'],
+  ['Real Estate', 'key'],
+  ['Attorneys & Legal Services', 'scale'],
+  ['Accountants & Tax Services', 'calculator'],
+  ['Medical & Healthcare', 'stethoscope'],
+  ['Dental', 'smile'],
+  ['Insurance', 'shield'],
+  ['Automotive', 'car'],
+  ['Beauty & Personal Care', 'scissors'],
+  ['Cleaning Services', 'sparkles'],
+  ['Landscaping', 'trees'],
+  ['Retail & Shopping', 'bag'],
+  ['Marketing & Advertising', 'megaphone'],
+  ['Technology & IT Services', 'monitor'],
+  ['Professional Services', 'briefcase'],
+  ['Education & Childcare', 'graduation'],
+  ['Transportation', 'truck'],
+  ['Photography & Events', 'camera'],
+  ['Financial Services', 'landmark'],
+  ['Other Local Businesses', 'store'],
+]
+
+export const COUNTIES: Record<string, string[]> = {
+  Atlantic: ['Absecon', 'Atlantic City', 'Brigantine', 'Egg Harbor Township', 'Galloway', 'Hammonton', 'Linwood', 'Margate City', 'Mays Landing', 'Northfield', 'Pleasantville', 'Somers Point', 'Ventnor City'],
+  Bergen: ['Bergenfield', 'Cliffside Park', 'Dumont', 'Elmwood Park', 'Englewood', 'Fair Lawn', 'Fort Lee', 'Garfield', 'Hackensack', 'Lodi', 'Lyndhurst', 'Mahwah', 'Oakland', 'Palisades Park', 'Paramus', 'Ramsey', 'Ridgefield', 'Ridgewood', 'Rutherford', 'Saddle Brook', 'Teaneck', 'Tenafly', 'Westwood', 'Wyckoff'],
+  Burlington: ['Bordentown', 'Burlington', 'Cinnaminson', 'Delran', 'Evesham', 'Florence', 'Maple Shade', 'Marlton', 'Medford', 'Moorestown', 'Mount Holly', 'Mount Laurel', 'Pemberton', 'Willingboro'],
+  Camden: ['Bellmawr', 'Berlin', 'Camden', 'Cherry Hill', 'Collingswood', 'Gloucester City', 'Haddonfield', 'Lindenwold', 'Pennsauken', 'Sicklerville', 'Voorhees', 'Winslow'],
+  'Cape May': ['Avalon', 'Cape May', 'Cape May Court House', 'North Wildwood', 'Ocean City', 'Sea Isle City', 'Stone Harbor', 'Wildwood'],
+  Cumberland: ['Bridgeton', 'Millville', 'Upper Deerfield', 'Vineland'],
+  Essex: ['Belleville', 'Bloomfield', 'Caldwell', 'East Orange', 'Irvington', 'Livingston', 'Maplewood', 'Millburn', 'Montclair', 'Newark', 'Nutley', 'Orange', 'South Orange', 'Verona', 'West Caldwell', 'West Orange'],
+  Gloucester: ['Deptford', 'Glassboro', 'Mantua', 'Monroe Township', 'Mullica Hill', 'Paulsboro', 'Pitman', 'Sewell', 'Washington Township', 'West Deptford', 'Williamstown', 'Woodbury'],
+  Hudson: ['Bayonne', 'Harrison', 'Hoboken', 'Jersey City', 'Kearny', 'North Bergen', 'Secaucus', 'Union City', 'Weehawken', 'West New York'],
+  Hunterdon: ['Clinton', 'Flemington', 'Frenchtown', 'High Bridge', 'Lambertville', 'Lebanon', 'Milford', 'Readington'],
+  Mercer: ['East Windsor', 'Ewing', 'Hamilton', 'Hightstown', 'Hopewell', 'Lawrenceville', 'Pennington', 'Princeton', 'Robbinsville', 'Trenton', 'West Windsor'],
+  Middlesex: ['Carteret', 'Cranbury', 'East Brunswick', 'Edison', 'Highland Park', 'Metuchen', 'Middlesex', 'Monroe Township', 'New Brunswick', 'North Brunswick', 'Old Bridge', 'Perth Amboy', 'Piscataway', 'Plainsboro', 'Sayreville', 'South Amboy', 'South Brunswick', 'South Plainfield', 'South River', 'Woodbridge'],
+  Monmouth: ['Aberdeen', 'Allentown', 'Asbury Park', 'Belmar', 'Colts Neck', 'Eatontown', 'Freehold', 'Hazlet', 'Holmdel', 'Howell', 'Keyport', 'Long Branch', 'Manalapan', 'Manasquan', 'Marlboro', 'Matawan', 'Middletown', 'Neptune', 'Ocean Township', 'Red Bank', 'Rumson', 'Tinton Falls', 'Wall Township'],
+  Morris: ['Boonton', 'Chatham', 'Chester', 'Denville', 'Dover', 'East Hanover', 'Florham Park', 'Hanover', 'Madison', 'Montville', 'Morris Plains', 'Morristown', 'Mount Olive', 'Parsippany', 'Randolph', 'Rockaway', 'Roxbury'],
+  Ocean: ['Barnegat', 'Bayville', 'Brick', 'Forked River', 'Jackson', 'Lacey', 'Lakewood', 'Little Egg Harbor', 'Long Beach Island', 'Manahawkin', 'Manchester', 'Plumsted', 'Point Pleasant', 'Point Pleasant Beach', 'Seaside Heights', 'Stafford', 'Toms River', 'Tuckerton', 'Waretown'],
+  Passaic: ['Clifton', 'Haledon', 'Hawthorne', 'Little Falls', 'Passaic', 'Paterson', 'Pompton Lakes', 'Totowa', 'Wanaque', 'Wayne', 'West Milford', 'Woodland Park'],
+  Salem: ['Carneys Point', 'Penns Grove', 'Pennsville', 'Pilesgrove', 'Salem', 'Woodstown'],
+  Somerset: ['Basking Ridge', 'Bedminster', 'Bernardsville', 'Bound Brook', 'Bridgewater', 'Franklin Township', 'Hillsborough', 'Manville', 'Montgomery', 'North Plainfield', 'Raritan', 'Somerset', 'Somerville', 'Warren', 'Watchung'],
+  Sussex: ['Andover', 'Franklin', 'Hamburg', 'Hopatcong', 'Newton', 'Sparta', 'Sussex', 'Vernon', 'Wantage'],
+  Union: ['Berkeley Heights', 'Clark', 'Cranford', 'Elizabeth', 'Hillside', 'Linden', 'New Providence', 'Plainfield', 'Rahway', 'Roselle', 'Roselle Park', 'Scotch Plains', 'Springfield', 'Summit', 'Union', 'Westfield'],
+  Warren: ['Belvidere', 'Blairstown', 'Hackettstown', 'Lopatcong', 'Phillipsburg', 'Washington'],
+}
+
+// Column, row and short label for the county tile map on the homepage.
+export const COUNTY_TILES: Record<string, [col: number, row: number]> = {
+  sussex: [2, 1], passaic: [3, 1], bergen: [4, 1],
+  warren: [1, 2], morris: [2, 2], essex: [3, 2], hudson: [4, 2],
+  hunterdon: [1, 3], somerset: [2, 3], union: [3, 3],
+  mercer: [2, 4], middlesex: [3, 4], monmouth: [4, 4],
+  gloucester: [1, 5], camden: [2, 5], burlington: [3, 5], ocean: [4, 5],
+  salem: [1, 6], cumberland: [2, 6], atlantic: [3, 6],
+  'cape-may': [3, 7],
+}
